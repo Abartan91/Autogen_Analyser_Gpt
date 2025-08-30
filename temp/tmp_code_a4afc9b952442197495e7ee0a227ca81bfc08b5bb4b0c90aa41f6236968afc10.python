@@ -1,0 +1,19 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Load the dataset
+data = pd.read_csv('data.csv')
+
+# Get the columns of the dataset
+columns = data.columns.tolist()
+
+# Plotting the data
+# Assuming there's a numeric column named 'value' and a categorical column named 'category'
+# Replace 'value' and 'category' with actual column names from your dataset
+plt.figure(figsize=(10, 6))
+data.groupby('category')['value'].mean().plot(kind='bar')
+plt.title('Average Value by Category')
+plt.xlabel('Category')
+plt.ylabel('Average Value')
+plt.savefig('output.png')
+plt.show()

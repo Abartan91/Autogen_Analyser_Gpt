@@ -1,0 +1,10 @@
+autogen-agentchat[openai]
+autogen-core
+autogen-ext
+dotenv
+openai
+tiktoken
+docker
+autogen-ext[docker]
+streamlit
+ 

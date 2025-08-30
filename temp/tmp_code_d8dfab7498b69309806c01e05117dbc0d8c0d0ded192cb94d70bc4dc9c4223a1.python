@@ -1,0 +1,22 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Load the Titanic dataset
+data = pd.read_csv('data.csv')
+
+# Count the number of survivors and non-survivors
+survival_counts = data['Survived'].value_counts()  # Assuming 'Survived' column exists
+
+# Create a bar plot
+plt.figure(figsize=(8, 6))
+survival_counts.plot(kind='bar', color=['red', 'green'])
+plt.title('Titanic Survival Status')
+plt.xlabel('Survival Status')
+plt.ylabel('Number of Passengers')
+plt.xticks(ticks=[0, 1], labels=['Not Survived', 'Survived'], rotation=0)
+plt.grid(axis='y')
+
+# Save the plot as output.png
+plt.savefig('output.png')
+plt.show()  # Show the plot
+print("Plot created and saved as output.png.")

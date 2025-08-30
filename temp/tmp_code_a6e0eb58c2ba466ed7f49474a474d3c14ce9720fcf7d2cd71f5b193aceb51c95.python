@@ -1,0 +1,10 @@
+import pandas as pd
+
+# Load the dataset
+data = pd.read_csv('data.csv')
+
+# Get the columns of the dataset
+columns = data.columns.tolist()
+
+# Print the column names
+print(columns)
