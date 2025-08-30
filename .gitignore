@@ -16,7 +16,7 @@ venv/
 .idea/
 
 # LangChain-related
-faiss_index/
+
 *.faiss
 *.pkl
 
@@ -37,4 +37,3 @@ logs/
 # Build/Dist
 dist/
 build/
-document_portal.egg-info/
